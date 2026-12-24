@@ -20,16 +20,17 @@ This project explores a national situation-report dataset stored as a CSV. The c
 │   └── 05_time_series.ipynb
 ├── Src/
 │   ├── datetime_processing.py
-│   ├── feature_engineering.py     # Empty
+│   ├── feature_engineering.py     
 │   ├── file_handler.py
-│   ├── resampling.py              # Empty
-│   └── visualization.py           # Empty
-├── main.py                        # Empty
+│   ├── resampling.py              
+│   └── visualization.py                                   
 ├── requirements.txt
 └── README.md
 ```
 
-`01_data_exploration.ipynb` contains the current exploratory analysis. `02_datetime_processing.ipynb` currently contains only a pandas import, and notebooks `03`–`05` are empty. The empty modules and notebooks are placeholders: their filenames indicate possible future work, not functionality that is already present.
+`01_data_exploration.ipynb` contains the current exploratory analysis. `02_datetime_processing.ipynb` converts the dataset to timeseries dataset.
+`03_time_series.ipynb` On this notebook we prepare data for ML preprocessing using lag features,rolling statistics and some Exploratory Data Analysis(EDA)
+`04_seasonality.ipynb` On this notebook we investigate wether time series data follows recurring patterns over particular periods of time.
 
 ## Dataset
 
